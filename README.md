@@ -46,8 +46,8 @@ traffic-sign-project-public/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/traffic-sign-project-public.git
-cd traffic-sign-project-public
+git clone https://github.com/BedirhanGokberk-A/traffic-sign-detection-yolov8.git
+cd traffic-sign-detection-yolov8
 ```
 
 Create a virtual environment:
