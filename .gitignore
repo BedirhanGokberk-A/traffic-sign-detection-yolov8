@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+outputs/detections.csv
+outputs/screenshots/
+
+models/*.pt
+videos/*.mp4
+
+.env
+.DS_Store
